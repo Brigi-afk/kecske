@@ -1,0 +1,47 @@
+main{
+    display: grid;
+    grid-template-columns: 200px auto 200px;
+    grid-template-areas: "h h h"
+    "b a j"
+    "f f f";
+}
+
+header{
+    grid-area: h;
+    border: 1px solid grey;
+}
+
+#bal{
+    grid-area: b;
+    border: 1px solid grey;
+}
+
+#jobb{
+    grid-area: j;
+    border: 1px solid grey;
+}
+
+img{
+    width: 70px;
+    cursor: grab;
+}
+
+article{
+    grid-area: a;
+    border: 1px solid grey;
+}
+
+#csonak{
+    background-image: url(kepek/csonak.png);
+    height: 400px;
+    background-repeat: no-repeat;
+    background-position: right;
+    display: flex;
+    align-items: center;
+    padding-left: 400px;
+}
+
+footer{
+    grid-area: f;
+    border: 1px solid grey;
+}
